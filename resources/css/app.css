@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --color-navy: #0A0F40;
+    --color-accent: #4F5FFF;
+    --color-ok: #34D399;
+    --color-warn: #FBBF24;
+    --color-danger: #F0607A;
+}
+
+.bg-liquid {
+    background: linear-gradient(to bottom, #050A2E 0%, #1A1F73 55%, #2D3192 100%);
+    background-attachment: fixed;
+}
+
+.bg-app {
+    background: linear-gradient(180deg, #050A2E 0%, #12175C 35%, #1A1F73 70%, #242980 100%);
+}
+
+[x-cloak] { display: none !important; }
+
+@keyframes scanline {
+    0%, 100% { top: 36px; }
+    50% { top: 232px; }
+}
+.scan-line { animation: scanline 2.4s ease-in-out infinite; }
